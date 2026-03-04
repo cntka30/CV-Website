@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  text-decoration: none;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f0f0f;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  background: #e7e7e7;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.navbar a {
+  margin: 0 20px;
+  font-size: 16px;
+  color: black;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: rgb(145, 0, 137);
+}
+
+.section {
+  padding: 120px 10% 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+  background: #ffffff;
+  width: 100%;
+  max-width: 900px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+.home-box {
+  background: #1a1a1a;
+  color: white;
+}
+
+.home-box h1 {
+  color: rgb(145, 0, 137);
+  margin-bottom: 10px;
+}
+
+.foto {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgb(145, 0, 137);
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.foto:hover {
+  transform: scale(1.1);
+}
+
+.social-icons {
+  margin-top: 20px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 10px;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+  border-radius: 50%;
+  background: white;
+  color: rgb(145, 0, 137);
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: rgb(145, 0, 137);
+  color: white;
+  transform: translateY(-5px);
+}
+
+.judul {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.judul span {
+  color: rgb(145, 0, 137);
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #333;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+.card:hover {
+  background: rgb(145, 0, 137);
+  transform: translateY(-8px);
+}
+
+.skill {
+  list-style: none;
+}
+
+.skill li {
+  margin: 10px 0;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.skill li:hover {
+  color: rgb(145, 0, 137);
+  transform: scale(1.05);
+}
+
+.keluarga-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.foto-keluarga {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgb(145, 0, 137);
+  transition: 0.3s;
+}
+
+.foto-keluarga:hover {
+  transform: scale(1.05);
+}
+
+.kontak-container p {
+  margin: 10px 0;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.kontak-container p:hover {
+  color: rgb(145, 0, 137);
+}
+
+footer {
+  background: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+
+@media(max-width: 768px){
+  .box{
+    padding: 25px;
+  }
+
+  .navbar a{
+    margin: 0 10px;
+    font-size: 14px;
+  }
+}
